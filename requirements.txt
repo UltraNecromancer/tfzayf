@@ -1,0 +1,6 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# 本地快速安装（含 A 股数据源与开发工具）
+-e .[dev,china]
+
+# 如需美股/全球数据，另装:
+# -e .[dev,china,us]
